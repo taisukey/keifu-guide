@@ -6,7 +6,7 @@ export default {
   extends: DefaultTheme,
   Layout() {
     return h(DefaultTheme.Layout, null, {
-      'layout-bottom': () => h(Footer)
+      'doc-after': () => h(Footer)
     })
   }
 }
