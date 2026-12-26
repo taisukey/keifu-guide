@@ -22,3 +22,9 @@
 .st-foot .ficons a:hover{ opacity:1; background:none; }
 .st-foot .ficons svg{ width:14px; height:14px; display:block; }
 .st-foot .muted{ opacity:.65; }
+
+/* keifu logo pair at the top of the entrance pages: light/dark switch */
+.kflogo-l { display: block; }
+.kflogo-d { display: none; }
+html.dark .kflogo-l { display: none; }
+html.dark .kflogo-d { display: block; }
